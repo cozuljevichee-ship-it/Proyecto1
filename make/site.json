@@ -1,0 +1,11 @@
+{
+  "title": "a",
+  "description": "This elegant web application showcases a funeral home with a full-screen background image, featuring a prominent logo and easy navigation for services and contact.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
